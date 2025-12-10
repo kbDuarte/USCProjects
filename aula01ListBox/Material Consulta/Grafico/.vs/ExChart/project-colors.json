@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "ProjectMap": {
+    "35579a80-e76e-4703-bac7-bb209e6aecec": {
+      "ProjectGuid": "35579a80-e76e-4703-bac7-bb209e6aecec",
+      "DisplayName": "ExChart",
+      "ColorIndex": 0
+    }
+  },
+  "NextColorIndex": 1
+}
